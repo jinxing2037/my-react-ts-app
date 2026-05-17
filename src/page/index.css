@@ -1,0 +1,73 @@
+.box {
+  background: lightblue;
+  width: 500px;
+  height: 1000px;
+}
+.node {
+  width: 300px;
+  height: 50px;
+  display: flex;
+  margin-top: 26px;
+}
+.node-icon {
+  width: 40px;
+  height: 40px;
+  background: lightcoral;
+  position: relative;
+
+}
+
+.node-txt{
+  margin-left: 40px;
+
+}
+
+.node-icon::after{
+  content: '';
+  position: absolute;
+  font-size: 40px;
+  left: 14px;
+  top: 30px;
+  width: 2px;
+  height: 60px;
+  background: red;
+}
+
+/* ----- */
+.sub-node {
+  width: 300px;
+  height: 50px;
+  display: flex;
+  margin-top: 26px;
+  margin-left: 80px;
+}
+.sub-node-icon {
+  width: 40px;
+  height: 40px;
+  background: lightcoral;
+  position: relative;
+
+}
+
+.sub-node-txt{
+  margin-left: 40px;
+
+}
+.sub-node-icon::before{
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 2px;
+  left: 0;
+  top: 10px;
+  background: red;
+}
+.sub-node-icon::after{
+  content: '';
+  position: absolute;
+  font-size: 40px;
+  left: 14px;
+  top: 30px;
+  background: red;
+
+}

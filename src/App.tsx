@@ -1,7 +1,7 @@
 /*
  * @Author: Jin Xing
  * @Date: 2020-10-11 21:23:48
- * @LastEditTime: 2021-03-03 23:45:51
+ * @LastEditTime: 2021-12-05 15:34:20
  * @LastEditors: Jin Xing
  * @Description:
  */
@@ -10,6 +10,7 @@ import logo from './logo.svg';
 import './App.css';
 import i18n from './i18n';
 import useForceUpdate from 'use-force-update';
+import Topology from './page/index';
 
 function App() {
   const forceUpdate = useForceUpdate();
@@ -19,10 +20,9 @@ function App() {
       forceUpdate();
     });
   };
-
   return (
     <div className="App">
-      <header className="App-header">
+      {/* <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
           Edit <code>src/App.tsx</code> and save to reload.
@@ -36,7 +36,8 @@ function App() {
           {i18n.t('person:photo')}
         </a>
         <button onClick={onClickBtn}>change</button>
-      </header>
+      </header> */}
+      <Topology></Topology>
     </div>
   );
 }
